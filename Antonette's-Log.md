@@ -11,5 +11,5 @@ August 16
 
 August 21
 * Our proposals:
-* * Miranda's: an astronomy themed learning game for middle and high school math and physics
+ * Miranda's: an astronomy themed learning game for middle and high school math and physics
 * We voted on which idea we will use for the project, and decided to go with Kristina's idea and work our way around it. Her idea was 
