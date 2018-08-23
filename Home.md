@@ -1,3 +1,3 @@
 Welcome to the BottomsUp wiki!
 
-# [[Personal Logs|Personal Logs]]
+### [[Personal Logs|Personal Logs]]
