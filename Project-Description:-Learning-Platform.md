@@ -6,3 +6,14 @@ Possible Roles for Clients:
 - Independent learner
 - School department head / administrator
 - Website administrator / maintainer
+
+**Problem**: How to get students engaged with an online learning environment?
+
+**Goal**: Create an application with an interface for teachers and students that allows: 
+
+* Students to interact with one another in online environment and learn course material provided by the instructor.
+* Teachers to follow students' progress
+* Students to keep track of their progress 
+* Have a graph that shows the class average with a point in the graph that shows where the user stands.
+
+
