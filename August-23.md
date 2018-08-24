@@ -1,7 +1,0 @@
-Our group discussed many ideas trying to decide on one. We finally decided on creating an online webpage similar to folio where students would be able to check their academic status and progress. It is going to have students attendance and grade. Students will be able to see the correlation between attending class and their grades. We also may have some type of leaderboard so students can compete for who attends class more often. 
-
-The webpage will also have some entertaining games for students to play. This will give students a reason to visit the site more often. We are going to incorporate a way for teachers to input questions and answers in the games so that students will have a fun way to learn the material. 
-
-Also, it will be helpful for teachers to monitor their students and see if enforcing the attendance policy helps student's grades improve. It will also make it possible for teachers to check attendance online and then they won't have to print out sign-in sheets. 
-
-We might also change our idea before August 27. Nothing is set in stone yet.
