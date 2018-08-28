@@ -14,5 +14,5 @@ August 21
 
 August 23
 * We spoke with Dr. Su about our idea. He suggested making a platform that will be useful to students and professors and make learning more effective to them, ie. the ability to control and track students' attendance etc.
-* We decided to add Dr. Su's idea to our project and started writing our project description.
+* We decided to add Dr. Su's idea to our project: an online learning platform with a featured game. We also started writing our project description.
 * Final project description and personas are due Monday (08/27/2018)
