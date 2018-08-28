@@ -4,4 +4,4 @@ Welcome to the BottomsUp wiki!
 
 ### [[Project Description|Project Description: Learning Platform]]
 
-### [[Personas||Personas]]
+### [[Personas|Personas]]
