@@ -13,6 +13,6 @@ August 21
 * We voted on which idea we will use for the project, and decided to go with Kristina's idea and work our way around it. Her idea was a game that involves a cat/creature that travels to different countries and collect items that has to do with that country. It can be a travel/tourism game.
 
 August 23
-* We spoke with Dr. Su about our idea. He suggested making a platform that will be useful, ie. the ability to control and track students' attendance etc.
+* We spoke with Dr. Su about our idea. He suggested making a platform that will be useful to students and professors and make learning more effective to them, ie. the ability to control and track students' attendance etc.
 * We decided to add Dr. Su's idea to our project and started writing our project description.
 * Final project description and personas are due Monday (08/27/2018)
