@@ -12,6 +12,6 @@ Picture 4:
 
 Picture 5:
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_155326.jpg)
-
+This student view provides the students a viewpoint of the system that gives the students all the tools and resources needed for the application.
 Picture 6:
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_155403.jpg)
