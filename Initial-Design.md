@@ -10,7 +10,7 @@ Administrator View: This will be the home page that an administrator will see on
 Student View #1: This will be the student view. It will have games to engage students and encourage students to visit the site. This will ensure the students will check their grades more often. We will have the attendance percentage displayed so that students can see how their grade correlate to attendance. We might also have a student process pie chart so students can see how far they are away from graduation. 
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_154247.jpg)
 
-Picture 5:
+Teacher View: This will be the teacher view which lets the teacher see a different navigation. The teacher can manuever from courses to gradebook and attendance. 
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_155326.jpg)
 
 Picture 6:
