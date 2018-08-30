@@ -13,5 +13,5 @@ Student View #1: This will be the student view. It will have games to engage stu
 Teacher View: This will be the teacher view which lets the teacher see a different navigation. The teacher can manuever from courses to gradebook and attendance. 
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_155326.jpg)
 
-Picture 6:
+ Student View 2: This viewpoint allows students to view and access tools and resources needed to use the application.
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_155403.jpg)
