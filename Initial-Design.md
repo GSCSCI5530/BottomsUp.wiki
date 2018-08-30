@@ -10,7 +10,7 @@ Picture 3: This will be the home page that an administrator will see once logged
 Picture 4:
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_154247.jpg)
 
-Picture 5:
+Picture 5: This will be the teacher view which lets the teacher see different navigation than student. The teacher can manuever from courses to gradebook to attendance. 
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_155326.jpg)
 This student view provides the students a viewpoint of the system that gives the students all the tools and resources needed for the application.
 Picture 6:
