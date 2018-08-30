@@ -6,3 +6,6 @@ Over the weekend, we continued to discuss several ideas for the project. Today i
 
 August 23:
 We discussed our ideas with Dr. Su, and he gave us feedback on how we could make our project more useful. We submitted a project description detailing our goals and potential clients. We also chose to use the program Unity for game development.
+
+August 30:
+We have changed our topic from a tourism game to an online education platform for college students and teachers. This week, we drew some sketches of what the interface might look like for various parts of the website. So far, we have drawn sketches for a student view, a teacher view, an administrator view, a guest view, and a login page.
