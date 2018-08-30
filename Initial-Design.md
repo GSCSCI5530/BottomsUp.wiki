@@ -12,6 +12,6 @@ Picture 4:
 
 Picture 5: This will be the teacher view which lets the teacher see different navigation than student. The teacher can manuever from courses to gradebook to attendance. 
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_155326.jpg)
-This student view provides the students a viewpoint of the system that gives the students all the tools and resources needed for the application.
-Picture 6:
+
+Student View 2:  This student view provides the students a viewpoint of the system that gives the students all the tools and resources needed for the application.
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/20180830_155403.jpg)
