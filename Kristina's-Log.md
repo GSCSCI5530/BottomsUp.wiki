@@ -11,3 +11,10 @@ The webpage will also have some entertaining games for students to play. This wi
 Also, it will be helpful for teachers to monitor their students and see if enforcing the attendance policy helps student's grades improve. It will also make it possible for teachers to check attendance online and then they won't have to print out sign-in sheets.
 
 We might also change our idea before August 27. Nothing is set in stone yet.
+
+August 30
+
+This week our group thought more about our project. I started looking for an online model platform so we can build our student platform with another. This will save us time so we don't have to build it from scratch. Everyone made a different design view of our website. I made the student design view which included a section for news, grades, attendance percentage, games, tutoring, email, personal information, graduation progress, and help section. 
+
+Our client informed us that he would like us to create a database that will map test questions with the college outcome, department outcome, and course outcome. I felt overwhelmed by this because I am not sure how to go about doing it. Hopefully, our group can figure out how exactly to do this. 
+
