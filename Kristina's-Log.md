@@ -18,3 +18,6 @@ This week our group thought more about our project. I started looking for an onl
 
 Our client informed us that he would like us to create a database that will map test questions with the college outcome, department outcome, and course outcome. I felt overwhelmed by this because I am not sure how to go about doing it. Hopefully, our group can figure out how exactly to do this. 
 
+September 6
+
+This week we talked more about our student portal. I searched for a student portal template that we could use to build our student portal off of. I started to look at what we are supposed to do for the detailed design and began planning the detailed design. 
