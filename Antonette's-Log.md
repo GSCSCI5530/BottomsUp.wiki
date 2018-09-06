@@ -18,4 +18,4 @@ August 23
 * Final project description and personas are due Monday (08/27/2018)
 
 August 30
-* Our group had a meeting in the campus library to discuss and create the initial design model for the system we are developing. I drew a model for the teachers' view.
+* Our group had a meeting in the campus library to discuss and create the initial design model for the system we are developing. I drew a sketch for the teachers' view.
