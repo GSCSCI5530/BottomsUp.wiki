@@ -9,3 +9,9 @@ We discussed our ideas with Dr. Su, and he gave us feedback on how we could make
 
 August 30:
 We have changed our topic from a tourism game to an online education platform for college students and teachers. This week, we drew some sketches of what the interface might look like for various parts of the website. So far, we have drawn sketches for a student view, a teacher view, an administrator view, a guest view, and a login page.
+
+September 6:
+This week, we agreed on how to divide up the workload for the detailed design and requirements page.
+
+September 13:
+We met with Dr. Su and asked questions about what features he is looking for. Then we brainstormed how to implement those features.
