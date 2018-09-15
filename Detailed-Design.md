@@ -1,5 +1,7 @@
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/teacher%20desgin.PNG)
+
 Professor View
+
 This will be the Professor's view of our webpage. On this page, the professor will be able to enter their test questions and map them to the course outcome. The course outcome will map to the department outcome which will map to the university outcome. This should allow teachers to have a bank of questions that they can use on tests. 
 
 ![](https://github.com/GSCSCI5530/BottomsUp/blob/master/student%20outcome.PNG)
