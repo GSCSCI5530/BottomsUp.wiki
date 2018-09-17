@@ -21,3 +21,7 @@ Our client informed us that he would like us to create a database that will map 
 September 6
 
 This week we talked more about our student portal. I searched for a student portal template that we could use to build our student portal off of. I started to look at what we are supposed to do for the detailed design and began planning the detailed design. 
+
+September 13
+
+This week we meet with Professor Su to get a better understanding of what is expected from our project. We talked more about how we are going to execute our design and who is going to do what. I created the detailed design for teacher view, student view, and the login view. I submitted them on GitHub with descriptions. 
