@@ -1,19 +1,12 @@
-We are planning to create an online learning platform that college teachers can use for their courses. The platform will incorporate one or more learning games with animations that will present information in an exciting way. The main goal is to increase the likelihood of students completing courses and earning high grades. Another goal is to make the platform highly customizable for teachers, so that they can tailor the platform to fit the needs of their course. The platform would come with built in graphs in a variety of styles so that students can visualize their progress, and teachers can monitor the attendance rates and grades of many students at once in a format that is easy to read. 
+We are planning to create an online course mapping system for professors. Professors will be able to enter their questions that they plan to ask students and map them to specific course outcomes. The course outcomes are what is expected of students to learn from the course. There are also expected department outcomes which is what the department expects students to have learned. Once professors have mapped their questions to the right course, the system will map the question to the department outcome and then map the department outcome to the university outcome. University outcome is what students should have learned when leaving the university. Professors will also be able to generate tests and homework assignments from the question banks. The professor will select which bank each question belongs in. This will help professors easily create new exams and assignments so they are not using the same questions every semester. There will also be a guest view which anyone can use. In the guest view, users will be able to enter a course and the system will display what the course outcomes, department outcomes, and university outcomes that are expected. This will help students to see what they should be learning and if they are on track knowledge wise. 
 
 Possible Roles for Clients:
-- Student
-- Teacher
-- Independent learner
-- School department head / administrator
-- Website administrator / maintainer
 
-**Problem**: How to get students engaged with an online learning environment?
+**Problem**: How can professors more easily map questions to course outcomes. 
+**Goal**: Create an application with an interface for professors and guests that: 
 
-**Goal**: Create an application with an interface for teachers and students that allows: 
-
-* Students to interact with one another in online environment and learn course material provided by the instructor.
-* Teachers to follow students' progress
-* Students to keep track of their progress 
-* Have a graph that shows the class average with a point in the graph that shows where the user stands.
+- Professors will easily be able to map questions to course outcomes
+- Guests will be able to see what they should be learning from their courses
+- Everyone will be able to see how courses outcomes map to department outcomes which map to university outcomes 
 
 
