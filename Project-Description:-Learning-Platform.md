@@ -2,7 +2,8 @@ We are planning to create an online course mapping system for professors. Profes
 
 Possible Roles for Clients:
 
-**Problem**: How can professors more easily map questions to course outcomes. 
+**Problem**: How can professors more easily map questions to course outcomes?
+ 
 **Goal**: Create an application with an interface for professors and guests that: 
 
 - Professors will easily be able to map questions to course outcomes
