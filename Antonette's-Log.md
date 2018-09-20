@@ -24,4 +24,4 @@ September 11
 * Detailed design is due this week which will be submitted by Kristina. Requirements is due next week which will be done by me and Miranda. I am responsible for the requirement elicitation section: actor-goal list, use cases, use case diagrams, SSDs.
 
 September 13
-* As our client, Dr. Su discussed what he wants to be done. Although he does not know exactly what he wants, he told us what is expected of us and our project. Detailed design is due tomorrow which will be submitted by Kristina. 
+* As our client, Dr. Su discussed what he wants to be done. Although he does not know exactly what he wants, he told us what is expected of us and our project. He restated the purpose of our website. Detailed design is submitted.
