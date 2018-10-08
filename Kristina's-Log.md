@@ -25,3 +25,15 @@ This week we talked more about our student portal. I searched for a student port
 September 13
 
 This week we meet with Professor Su to get a better understanding of what is expected from our project. We talked more about how we are going to execute our design and who is going to do what. I created the detailed design for teacher view, student view, and the login view. I submitted them on GitHub with descriptions. 
+
+September 21
+
+This week our group focused on the requirements. We all contributed to the requirements and added different parts to the requirements. We now have a rough outline of the requirements that need to be added to as we go along. We also meet with Professor Su to see exactly what he expected from us in the requirements document. 
+
+September 28
+
+This week we did not do anything for our project. We focused on our midterm and quizzes and studied for those. 
+
+October 5
+
+This week we took our midterm and discussed how to do our software design specifications document. 
