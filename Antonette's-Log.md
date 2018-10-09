@@ -33,7 +33,7 @@ September 25
 * We didn't do anything this week because next week is our midterms, and we needed to study.
 
 October 4
-* Our group met to go over what needs to be done and what is due for the week. Assigned job to each member.
+* Our group met to go over what needs to be done and what is due for the week. Assigned job to each member for the SDS document.
 
 October 9
 * 
