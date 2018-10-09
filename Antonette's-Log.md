@@ -25,3 +25,12 @@ September 11
 
 September 13
 * As our client, Dr. Su discussed what he wants to be done. Although he does not know exactly what he wants, he told us what is expected of us and our project. He restated the purpose of our website. Detailed design is submitted.
+
+September 20
+* We asked more questions to our client, Dr. Su based on what else he wants for the system. "He likes the quantity approach to measure how good students are to this field. Develop a program to ease the cost of question to mapping. Assign the weight to a learning goal. Add a question and map question to that learning goal for that class or use weight to map the question."
+
+October 4
+* Our group met to go over what needs to be done and what is due for the week. Assigned job to each member.
+
+October 9
+* 
