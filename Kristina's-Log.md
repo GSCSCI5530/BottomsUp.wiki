@@ -37,3 +37,7 @@ This week we did not do anything for our project. We focused on our midterm and 
 October 5
 
 This week we took our midterm and discussed how to do our software design specifications document. 
+
+October 12
+
+This week we finished our software design specifications documents. 
