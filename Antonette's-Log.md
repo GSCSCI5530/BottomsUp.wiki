@@ -36,4 +36,26 @@ October 4
 * Our group met to go over what needs to be done and what is due for the week. Assigned job to each member for the SDS document.
 
 October 9
-* 
+* We met to finish SDS document. Dr. Su mentioned that he would like a prototype by the end of the month.
+
+October 16
+* We started learning Python and incorporate it to Django. Our project is based off of Django using Python code. 
+
+October 18
+* In the morning, we had a meeting with Dr. Su. We asked him more about 
+
+October 23
+* We had a group meeting but we worked separately. I started working on the login page.
+
+October 25
+* Dr.
+
+October 30
+* I could not attend our group meeting due to personal reasons. 
+
+November 1
+* Our group met with Dr. Su and we showed him our current interface. He said the interface needs to look better, but it needs to have the functionality first.
+* We didn't meet later that day and decided to work separately. I worked more on graphs and tried to use plotly to help me. I couldn't get a bell curve to work.  
+
+November 6
+* Our group met and talked about how we are going to present Thursday. We started a PowerPoint to guide us through the presentation. We also met with Dr. Su and asked him regarding Andrew's question about department and course goals, how it is graded.
