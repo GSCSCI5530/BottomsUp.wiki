@@ -41,3 +41,31 @@ This week we took our midterm and discussed how to do our software design specif
 October 12
 
 This week we finished our software design specifications documents. 
+
+October 19
+
+This week we started with Django and learning python.  
+
+October 26
+
+This week we continued developing our interface and learning python. 
+
+November 2
+
+This week we finished up adding the courses, learning goals, and professors. We begin to prepare for our presentation for the class. 
+
+November 9
+
+This week we created a powerpoint and presented our project to the class. 
+
+November 16
+
+This week we started to develop the student/guest interface and how they can view what learning goals are expected from each course. 
+
+November 23
+
+We did not work on our project due to the break.
+
+November 30
+
+We begin to finsih up our project and do some touch ups on our docmentation. 
